@@ -12,7 +12,7 @@ public class LC35LowerBoundFirstTarget {
             // If nums[mid] is smaller, search the right half.
             if (nums[mid]< target) left = mid+1;
             // If nums[mid] is larger, search the left half.
-            else return right = mid-1;
+            else  right = mid-1;
         }
         return left;
     }
